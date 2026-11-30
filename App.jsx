@@ -1,13 +1,13 @@
 import React, { useEffect, useRef, useState, useCallback } from 'react';
-import { GameEngine } from './game/GameEngine';
-import { audioEngine } from './game/AudioEngine';
-import MainMenu from './components/MainMenu';
-import HUD from './components/HUD';
-import TerminalPuzzleModal from './components/TerminalPuzzleModal';
-import DatapadModal from './components/DatapadModal';
-import PauseMenu from './components/PauseMenu';
-import GameOverScreen from './components/GameOverScreen';
-import VictoryScreen from './components/VictoryScreen';
+import { GameEngine } from './GameEngine.js';
+import { audioEngine } from './AudioEngine.js';
+import MainMenu from './MainMenu.jsx';
+import HUD from './HUD.jsx';
+import TerminalPuzzleModal from './TerminalPuzzleModal.jsx';
+import DatapadModal from './DatapadModal.jsx';
+import PauseMenu from './PauseMenu.jsx';
+import GameOverScreen from './GameOverScreen.jsx';
+import VictoryScreen from './VictoryScreen.jsx';
 
 export default function App() {
   const mountRef = useRef(null);
