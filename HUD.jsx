@@ -1,6 +1,6 @@
 import React from 'react';
 import { Flashlight, Heart, Zap, BookOpen, Shield, AlertTriangle, Crosshair } from 'lucide-react';
-import { WEAPONS } from '../game/constants';
+import { WEAPONS } from './constants.js';
 
 export default function HUD({ hud, clueToast }) {
   if (!hud) return null;
