@@ -1,6 +1,6 @@
 import React from 'react';
 import { BookOpen, Lock, X } from 'lucide-react';
-import { CLUE_DATABASE } from '../game/constants';
+import { CLUE_DATABASE } from './constants.js';
 
 export default function DatapadModal({ cluesFound, onClose }) {
   const allClues = Object.values(CLUE_DATABASE);
