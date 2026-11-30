@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Lock, Unlock, Terminal, X, CheckCircle2, AlertCircle } from 'lucide-react';
-import { BIO_TERMINAL_CODE } from '../game/constants';
-import { audioEngine } from '../game/AudioEngine';
+import { BIO_TERMINAL_CODE } from './game/constants';
+import { audioEngine } from './game/AudioEngine';
 
 export default function TerminalPuzzleModal({ cluesFound, onSolved, onClose }) {
   const [stage, setStage] = useState(1); // 1: 4-digit code, 2: Frequency Alignment
