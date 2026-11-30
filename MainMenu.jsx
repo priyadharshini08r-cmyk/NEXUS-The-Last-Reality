@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Play, ShieldAlert, Sliders, FileText, Volume2, VolumeX, ChevronRight, Crosshair } from 'lucide-react';
-import { DIFFICULTIES } from '../game/constants';
+import { DIFFICULTIES } from './constants.js';
 
 export default function MainMenu({
   difficulty,
